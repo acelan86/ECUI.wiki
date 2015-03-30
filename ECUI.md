@@ -1,9 +1,8 @@
-## domready, 调用init方法 （core）
-### initEnv
-   * 绑定全局接管事件 attachEvent(document, o, currEnv[o]);(:1701)
-      1.click, mousedown, mouseup, mouseover, mouse move (:175)
-      2.keydown, keypress, keyup(:1457)
-      3.mousewheel(:1501)
+1. ## domready, 调用init方法 （core）
+1. initEnv, 绑定全局接管事件 attachEvent(document, o, currEnv[o]);(:1701)
+1. click, mousedown, mouseup, mouseover, mouse move (:175)
+1. keydown, keypress, keyup(:1457)
+1. mousewheel(:1501)
    * 使用一个临时插入的节点来活的viewport的一些信息(:1713)
 
 ```javascript
